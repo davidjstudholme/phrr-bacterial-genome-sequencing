@@ -10,7 +10,7 @@ Search the [tab-separated index](02_genome_assemblies/published_records.tsv) by 
 
 The index preserves columns A–E of Table S2 in worksheet order. All 17 versioned GenBank accessions match the repository’s original list as a set. The two lists have different orders, so match records by accession. The index reflects the published versions and makes no claim about subsequent database revisions.
 
-**A note on NCPPB 1939.** Table 3 and Table S2 print *Xanthomonas codiae* in parentheses. The discussion uses *Xanthomonas codiaei*. The index retains the table spelling. Searching by NCPPB number avoids ambiguity.
+**NCPPB 1939 — spelling correction.** The correct spelling is *Xanthomonas codiaei* Vauterin et al. 1995, as listed by [Bull et al. (2010) in the ISPP list of plant pathogenic bacteria](https://www.isppweb.org/SMC_Files/Bull%20et%20al.%202010%20JPP%20List.pdf#page=22) and [LPSN](https://lpsn.dsmz.de/species/xanthomonas-codiaei). The article’s discussion uses this spelling. Table 3 and supplementary Table S2 omit the final *i*. The index preserves *Xanthomonas codiae* in `taxon_as_printed` for traceability. Use *X. codiaei* when citing the species.
 
 ## Guide to the supplementary workbook
 
