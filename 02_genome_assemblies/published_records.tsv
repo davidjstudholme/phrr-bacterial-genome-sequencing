@@ -1,0 +1,18 @@
+table_s2_row	taxon_as_printed	ncppb_number	genbank_assembly	bioproject	biosample
+5	“Xanthomonas axonopodis pv. poinsettiicola” (Xanthomonas codiae)	1939	GCA_041484315.1	PRJNA1129913	SAMN42178461
+6	“Xanthomonas axonopodis pv. poinsettiicola” (Xanthomonas euvesicatoria)	3948	GCA_041489455.1	PRJNA1129913	SAMN42178462
+7	“Xanthomonas axonopodis pv. poinsettiicola” (Xanthomonas euvesicatoria)	581	GCA_041486685.1	PRJNA1129913	SAMN42178463
+8	Agrobacterium arsenijevicii	4602	GCA_040719245.2	PRJNA1126170	SAMN41926240
+9	Pectobacterium aroidearum	929	GCA_041228105.1	PRJNA1127186	SAMN41994899
+10	Ralstonia syzygii subsp. celebesensis	3725	GCA_041734965.1	PRJNA1130007	SAMN42180103
+11	Ralstonia syzygii subsp. celebesensis	3727	GCA_041734835.1	PRJNA1130007	SAMN42180105
+12	Ralstonia syzygii subsp. celebesensis	3728	GCA_041228115.3	PRJNA1130007	SAMN42180106
+13	Xanthomonas arboricola pv. corylina	935	GCA_041228085.2	PRJNA1127218	SAMN41996496
+14	Xanthomonas arboricola pv. pruni	416	GCA_041464225.1	PRJNA1127218	SAMN41996497
+15	Xanthomonas euvesicatoria pv. fici	3886	GCA_041463755.1	PRJNA1129842	SAMN42175585
+16	Xanthomonas euvesicatoria pv. fici	3887	GCA_041463645.1	PRJNA1129842	SAMN42175586
+17	Xanthomonas euvesicatoria pv. fici	3797	GCA_041463635.1	PRJNA1129842	SAMN42175584
+18	Xanthomonas euvesicatoria pv. fici	2372	GCA_041463625.1	PRJNA1129842	SAMN42175581
+19	Xanthomonas euvesicatoria pv. fici	3795	GCA_041463615.1	PRJNA1129842	SAMN42175582
+20	Xanthomonas euvesicatoria pv. fici	3796	GCA_041463605.1	PRJNA1129842	SAMN42175583
+21	Xanthomonas hydrangeae	4692	GCA_041228055.1	PRJNA1127218	SAMN41996498
