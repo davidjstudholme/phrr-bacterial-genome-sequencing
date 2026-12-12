@@ -35,7 +35,7 @@ Confidence Oteng Amoako, Emilymary Chima Okolie and David J. Studholme (2025). [
 - [QUAST quality assessment](03_quast/commands.sh).
 - FastANI comparisons: [Pseudomonas](05_fastani_Pseudomonas/README.md), [Ralstonia](06_fastani_Ralstonia/README.md), [Xanthomonas](07_fastani_Xanthomonas/README.md).
 
-See the [published genome reconciliation](https://github.com/davidjstudholme/assembling-bacterial-genomes/blob/main/PUBLISHED_GENOMES.md) for the relationship to the central local assembly inventory.
+See the [published genome reconciliation](https://github.com/davidjstudholme/assembling-bacterial-genomes/blob/main/PUBLISHED_GENOMES.md#2025-plant-health-risk-register-resource) for local match status. The [central inventory](https://github.com/davidjstudholme/assembling-bacterial-genomes/blob/main/published_genomes.tsv) uses the same 17 strain–accession pairs and Table S2 row numbers.
 
 ## Related research resources
 
